@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* navigation */
+
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-size: 25px;
+    padding-right: 25px;
+    background-color:   #eef2ea   ;
+    border-bottom: 1px solid #d6ddcf;    
+}
+
+nav a{
+    text-decoration: none;
+    color: #2c2c2c;
+    font-weight: 500;
+}
+
+.active, nav a:hover{
+    color: #ab1114;
+}
+
+
+
+
+/* page1 */
+#main1{
+    background-image: url('https://t4.ftcdn.net/jpg/03/10/83/77/360_F_310837703_PPE6KxB7ICc7gDdkxJAluojJgcOabIXq.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+
+}
+
+.name{
+    padding-top: 180px;
+    padding-left: 500px;
+    font-size: 100px;
+    font-family: 'Pacifico';
+    margin-bottom: 30px;
+}
+
+
+   
+   
+
+.about{
+    
+    padding-left: 600px;
+    font-size: 40px;
+    padding-top: 15px;
+  
+    
+}
+.about {
+  animation:slide 1s ease-out;
+}
+
+@keyframes slide{
+  from {
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* page2 */
+.page1{
+    background-image: url('https://img.freepik.com/free-photo/italian-pasta-collection-frame_23-2148551617.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+
+}
+#menu{
+    height: 100px;
+    width: auto;
+    display: grid;
+    flex-direction: column;
+    gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 200px;
+    padding-left: 350px;
+  
+
+}
+li{
+    font-size: 25px;
+    font-weight:bold ;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.list1{
+    font-size: 19px;
+    padding-left: 20px;
+}
+
+/* gallerypage */
+#gallery{
+    background-color: antiquewhite;
+    height: 100vh;
+    width: auto;
+    display: grid;
+    flex-direction: column;
+    grid-template-columns: repeat(3, 0fr);
+}
+.photo1{
+   
+    /* object-fit: cover; */
+    height: 400px;
+    width: 500px;
+    padding-top: 80px;
+    padding-left: 200px;
+
+  
+  
+
+    
+    
+}
+.photo2{
+   
+    object-fit: cover;
+    height: 400px;
+    width: 420px;
+    padding-top: 80px;
+    padding-left: 150px;
+
+   
+ 
+ 
+    
+    
+}
+.photo3{
+    
+    object-fit: cover;
+    height: 400px;
+    width: 500px;
+    padding-left: 200px;
+    padding-top: 80px;
+  
+  
+    
+    
+}
+.photo4{
+    
+    object-fit: cover;
+    height: 300px;
+    width: 420px;
+    padding-left: 150px;
+  
+}
+.photo5{
+ object-fit: cover;
+    height: 300px;
+    width: 420px;
+}
+.photo6{
+ object-fit: cover;
+    height: 300px;
+    width: 420px;
+    padding-left: 150px;
+}
+
+
+/* contact */
+#contact{
+    background-image: url('images/360_F_254208823_NXcV5RCcWJ1vgSuWjhPqIpPmqXIyBrDO.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.con{
+ 
+    height: 400px;
+    width: 800px;
+    padding-left: 250px;
+    font-size: 40px;
+    color: white;
+    
+   
+    
+}
+.conmail{
+    margin-bottom: 30px;
+}
+.conadd{
+    margin-bottom: 30px;
+}
+.emailimg{
+    height: 40px;
+    width: 40px;
+    
+}
+a{
+    color:red;
+}
